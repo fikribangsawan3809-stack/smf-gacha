@@ -54,9 +54,9 @@
       "harga10": 100,
       "warna": "#6CB4EE",
       "mulai": "2026-12-30 17:15",
-      "selesai": "2027-01-07 23:59",
+      "selesai": "2026-12-30 19:00",
       "peluang": { "biasa": 60, "bagus": 30, "langka": 10 },
-      "peluang_unggulan": 100,
+      "peluang_unggulan": 2,
       "jaminan_10": "langka",
       "pity": 50,
       "pemain": [
