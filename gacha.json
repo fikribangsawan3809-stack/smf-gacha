@@ -1,72 +1,72 @@
 {
   "format": "SMF-GACHA",
   "zona": "Asia/Jakarta",
-  "banners": [
-    {
-      "id": "event-hny-2027-v3",
-      "nama": "HAPPY NEW YEAR",
-      "info": "Kartu edisi terbatas, cuma selama event!",
-      "mata_uang": "koin",
-      "harga1": 50,
-      "harga10": 500,
-      "warna": "#FFD700",
-      "mulai": "2027-01-01 00:00",
-      "selesai": "2027-01-01 12:00",
-      "peluang": { "biasa": 45, "bagus": 30, "langka": 15, "elit": 10 },
-      "peluang_unggulan": 10,
-      "jaminan_10": "elit",
-      "pity": 999,
-      "pemain": [
-        {
-          "name": "Vinicius Junior",
-          "pos": "FW",
-          "ovr": 85,
-          "age": 26,
-          "nat": "Brazil",
-          "statistik": { "kecepatan": 96, "tembakan": 82, "umpan": 80, "dribel": 90, "bertahan": 35, "fisik": 68 }
-        },
-        {
-          "name": "Kevin De Bruyne",
-          "pos": "MF",
-          "ovr": 85,
-          "age": 35,
-          "nat": "Belgia",
-          "statistik": { "kecepatan": 72, "tembakan": 88, "umpan": 95, "dribel": 87, "bertahan": 65, "fisik": 78 }
-        }
-      ]
+  "jenis_kartu": {
+    "showtime": {
+      "nama": "Show Time",
+      "warna": "#FF3D81",
+      "bonus": 0
     },
+    "bigtime": {
+      "nama": "Big Time",
+      "warna": "#FF7A1A",
+      "bonus": 0
+    },
+    "epic": {
+      "nama": "Epic",
+      "warna": "#18D6C8",
+      "bonus": 0
+    }
+  },
+  "banners": [
     {
       "id": "uang",
       "nama": "Gacha Uang",
       "mata_uang": "uang",
       "harga1": 1500,
       "harga10": 13500,
-      "peluang": { "biasa": 76, "bagus": 19, "langka": 4.4, "elit": 0.5, "legenda": 0.1 }
+      "peluang": {
+        "biasa": 76,
+        "bagus": 19,
+        "langka": 4.4,
+        "elit": 0.5,
+        "legenda": 0.1
+      }
     },
     {
       "id": "koin",
       "nama": "Gacha Koin",
       "mata_uang": "koin",
-      "harga1": 150,
+      "harga1": 100,
       "harga10": 900,
-      "peluang": { "bagus": 60, "langka": 31, "elit": 7.5, "legenda": 1.5 },
+      "peluang": {
+        "bagus": 60,
+        "langka": 31,
+        "elit": 7.5,
+        "legenda": 1.5
+      },
       "jaminan_10": "elit",
-      "pity": 100
+      "pity": 40
     },
     {
       "id": "event-messi-2027",
       "nama": "Spesial Messi",
       "info": "Kartu edisi terbatas, cuma selama event!",
       "mata_uang": "koin",
-      "harga1": 300,
-      "harga10": 3500,
+      "harga1": 150,
+      "harga10": 1350,
       "warna": "#6CB4EE",
-      "mulai": "2026-12-31 03:00",
-      "selesai": "2027-01-02 23:59",
-      "peluang": { "bagus": 94.5, "langka": 3, "elit": 2, "legenda": 0.5 },
-      "peluang_unggulan": 0.1,
+      "mulai": "2026-12-31 00:00",
+      "selesai": "2027-01-07 23:59",
+      "peluang": {
+        "bagus": 55,
+        "langka": 33,
+        "elit": 10,
+        "legenda": 2
+      },
+      "peluang_unggulan": 2,
       "jaminan_10": "elit",
-      "pity": 10000,
+      "pity": 50,
       "pemain": [
         {
           "name": "Lionel Messi",
@@ -74,32 +74,29 @@
           "ovr": 95,
           "age": 29,
           "nat": "Argentina",
-          "statistik": { "kecepatan": 110, "tembakan": 118, "umpan": 115, "dribel": 120, "bertahan": 55, "fisik": 90 }
-        }
-      ]
-    },
-    {
-      "id": "event-beta-test",
-      "nama": "Spesial ronaldo 2026",
-      "info": "Kartu edisi terbatas, cuma selama event!",
-      "mata_uang": "koin",
-      "harga1": 0,
-      "harga10": 100,
-      "warna": "#6CB4EE",
-      "mulai": "2026-12-30 17:15",
-      "selesai": "2026-12-30 19:00",
-      "peluang": { "biasa": 60, "bagus": 30, "langka": 10 },
-      "peluang_unggulan": 2,
-      "jaminan_10": "langka",
-      "pity": 50,
-      "pemain": [
-        {
-          "name": "Cristiano Ronaldo",
-          "pos": "FW",
-          "ovr": 90,
-          "age": 42,
-          "nat": "Portugal",
-          "statistik": { "kecepatan": 95, "tembakan": 120, "umpan": 80, "dribel": 90, "bertahan": 55, "fisik": 110 }
+          "jenis": "bigtime",
+          "kelangkaan": "legenda",
+          "batas": 1,
+          "statistik": {
+            "kecepatan": 92,
+            "tembakan": 97,
+            "umpan": 96,
+            "dribel": 99,
+            "bertahan": 55,
+            "fisik": 90
+          },
+          "skill": [
+            {
+              "tipe": "lengkung_kilat",
+              "nama": "Tendangan Pisang",
+              "level": 3
+            },
+            "dribel_sulap",
+            {
+              "tipe": "pengganti_super",
+              "level": 2
+            }
+          ]
         }
       ]
     }
