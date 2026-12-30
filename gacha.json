@@ -3,6 +3,39 @@
   "zona": "Asia/Jakarta",
   "banners": [
     {
+      "id": "event-hny-2027-v3",
+      "nama": "HAPPY NEW YEAR",
+      "info": "Kartu edisi terbatas, cuma selama event!",
+      "mata_uang": "koin",
+      "harga1": 50,
+      "harga10": 500,
+      "warna": "#FFD700",
+      "mulai": "2027-01-01 00:00",
+      "selesai": "2027-01-01 12:00",
+      "peluang": { "biasa": 45, "bagus": 30, "langka": 15, "elit": 10 },
+      "peluang_unggulan": 10,
+      "jaminan_10": "elit",
+      "pity": 999,
+      "pemain": [
+        {
+          "name": "Vinicius Junior",
+          "pos": "FW",
+          "ovr": 85,
+          "age": 26,
+          "nat": "Brazil",
+          "statistik": { "kecepatan": 96, "tembakan": 82, "umpan": 80, "dribel": 90, "bertahan": 35, "fisik": 68 }
+        },
+        {
+          "name": "Kevin De Bruyne",
+          "pos": "MF",
+          "ovr": 85,
+          "age": 35,
+          "nat": "Belgia",
+          "statistik": { "kecepatan": 72, "tembakan": 88, "umpan": 95, "dribel": 87, "bertahan": 65, "fisik": 78 }
+        }
+      ]
+    },
+    {
       "id": "uang",
       "nama": "Gacha Uang",
       "mata_uang": "uang",
