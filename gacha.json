@@ -107,19 +107,26 @@
       "id": "event-free-koin-maintenance",
       "nama": "FREE KOIN KHUSUS SETELAH MAINTENANCE",
       "info": "Nukarin uang menjadi koin, setiap 10 uang jadi 100 koin!",
-      "tipe": "tukar",
+      "mata_uang": "uang",
+      "harga1": 10,
+      "harga10": 100,
       "warna": "#00FF88",
       "mulai": "2026-12-30 21:26",
       "selesai": "2026-12-30 21:35",
-      "peluang": { "legenda": 100 },
+      "peluang": { "bagus": 60, "langka": 25, "elit": 10, "legenda": 5 },
       "peluang_unggulan": 100,
-      "tukar": {
-        "dari": "uang",
-        "ke": "koin",
-        "jumlah_dari": 10,
-        "jumlah_ke": 100,
-        "peluang": 100
-      }
+      "jaminan_10": "elit",
+      "pity": 10,
+      "pemain": [
+        {
+          "name": "100 Koin",
+          "pos": "FW",
+          "ovr": 85,
+          "age": 18,
+          "nat": "Koin",
+          "statistik": { "kecepatan": 100, "tembakan": 100, "umpan": 100, "dribel": 100, "bertahan": 100, "fisik": 100 }
+        }
+      ]
     }
   ]
 }
