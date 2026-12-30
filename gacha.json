@@ -57,7 +57,7 @@
       "harga10": 1350,
       "warna": "#6CB4EE",
       "mulai": "2026-12-31 06:00",
-      "selesai": "2027-01-05 23:59",
+      "selesai": "2027-01-05 09:00",
       "peluang": {
         "bagus": 55,
         "langka": 33,
@@ -74,7 +74,7 @@
           "ovr": 95,
           "age": 29,
           "nat": "Argentina",
-          "jenis": "bigtime",
+          "jenis": "epic",
           "kelangkaan": "legenda",
           "batas": 1,
           "statistik": {
@@ -84,19 +84,7 @@
             "dribel": 99,
             "bertahan": 55,
             "fisik": 90
-          },
-          "skill": [
-            {
-              "tipe": "lengkung_kilat",
-              "nama": "Tendangan Pisang",
-              "level": 3
-            },
-            "dribel_sulap",
-            {
-              "tipe": "pengganti_super",
-              "level": 2
-            }
-          ]
+          }
         }
       ]
     }
