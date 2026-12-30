@@ -63,7 +63,7 @@
       "warna": "#6CB4EE",
       "mulai": "2026-12-31 00:00",
       "selesai": "2027-01-02 23:59",
-      "peluang": { "bagus": 99, "langka": 20, "elit": 80, "legenda": 1 },
+      "peluang": { "bagus": 90, "langka": 5, "elit": 3, "legenda": 2 },
       "peluang_unggulan": 1,
       "jaminan_10": "elit",
       "pity": 10000,
