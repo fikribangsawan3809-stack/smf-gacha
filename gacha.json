@@ -18,7 +18,7 @@
       "pemain": [
         {
           "name": "Vinícius Júnior",
-          "pos": "FW/LW",
+          "pos": "FW",
           "ovr": 85,
           "age": 26,
           "nat": "Brazil",
@@ -26,7 +26,7 @@
         },
         {
           "name": "Kevin De Bruyne",
-          "pos": "MF/CAM",
+          "pos": "MF",
           "ovr": 85,
           "age": 35,
           "nat": "Belgia",
