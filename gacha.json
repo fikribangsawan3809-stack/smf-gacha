@@ -7,7 +7,7 @@
       "peluang": { "biasa": 76, "bagus": 19, "langka": 4.4, "elit": 0.5, "legenda": 0.1 }
     },
     {
-      "id": "koin", "nama": "Gacha Koin", "mata_uang": "koin", "harga1": 100, "harga10": 900,
+      "id": "koin", "nama": "Gacha Koin", "mata_uang": "koin", "harga1": 150, "harga10": 900,
       "peluang": { "bagus": 60, "langka": 31, "elit": 7.5, "legenda": 1.5 },
       "jaminan_10": "elit", "pity": 40
     },
