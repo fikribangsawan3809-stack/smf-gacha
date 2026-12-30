@@ -61,7 +61,7 @@
       "harga1": 300,
       "harga10": 3500,
       "warna": "#6CB4EE",
-      "mulai": "2026-12-31 00:00",
+      "mulai": "2026-12-31 06:00",
       "selesai": "2027-01-02 23:59",
       "peluang": { "bagus": 94.5, "langka": 3, "elit": 2, "legenda": 0.5 },
       "peluang_unggulan": 0.5,
