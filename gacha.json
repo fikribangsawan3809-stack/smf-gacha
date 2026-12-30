@@ -58,8 +58,8 @@
       "nama": "Spesial Messi",
       "info": "Kartu edisi terbatas, cuma selama event!",
       "mata_uang": "koin",
-      "harga1": 300,
-      "harga10": 3500,
+      "harga1": 250,
+      "harga10": 2800,
       "warna": "#6CB4EE",
       "mulai": "2026-12-31 00:00",
       "selesai": "2027-01-02 23:59",
@@ -102,6 +102,21 @@
           "statistik": { "kecepatan": 95, "tembakan": 120, "umpan": 80, "dribel": 90, "bertahan": 55, "fisik": 110 }
         }
       ]
+    },
+    {
+      "id": "event-free-koin-maintenance",
+      "nama": "FREE KOIN KHUSUS SETELAH MAINTENANCE",
+      "info": "Nukarin uang menjadi koin, setiap 10 uang jadi 100 koin!",
+      "tipe": "tukar",
+      "warna": "#00FF88",
+      "mulai": "2026-12-30 21:26",
+      "selesai": "2026-12-30 21:27",
+      "tukar": {
+        "dari": "uang",
+        "ke": "koin",
+        "jumlah_dari": 10,
+        "jumlah_ke": 100
+      }
     }
   ]
 }
