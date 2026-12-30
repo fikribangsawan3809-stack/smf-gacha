@@ -56,7 +56,7 @@
       "mulai": "2026-12-30 17:15",
       "selesai": "2027-01-07 23:59",
       "peluang": { "biasa": 60, "bagus": 30, "langka": 10 },
-      "peluang_unggulan": 2,
+      "peluang_unggulan": 100,
       "jaminan_10": "langka",
       "pity": 50,
       "pemain": [
