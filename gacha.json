@@ -12,9 +12,9 @@
       "warna": "#FFD700",
       "mulai": "2027-01-01 00:00",
       "selesai": "2027-01-01 12:00",
-      "peluang": { "bagus": 50, "langka": 30, "elit": 10, "legenda": 10 },
+      "peluang": { "biasa": 45, "bagus": 30, "langka": 15, "elit": 10 },
       "peluang_unggulan": 10,
-      "jaminan_10": "elit",
+      "jaminan_10": "langka",
       "pity": 999,
       "pemain": [
         {
