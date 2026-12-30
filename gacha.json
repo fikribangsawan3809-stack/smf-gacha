@@ -58,13 +58,13 @@
       "nama": "Spesial Messi",
       "info": "Kartu edisi terbatas, cuma selama event!",
       "mata_uang": "koin",
-      "harga1": 250,
-      "harga10": 2800,
+      "harga1": 300,
+      "harga10": 3500,
       "warna": "#6CB4EE",
       "mulai": "2026-12-31 00:00",
       "selesai": "2027-01-02 23:59",
-      "peluang": { "bagus": 90, "langka": 5, "elit": 3, "legenda": 2 },
-      "peluang_unggulan": 1,
+      "peluang": { "bagus": 94.5, "langka": 3, "elit": 2, "legenda": 0.5 },
+      "peluang_unggulan": 0.5,
       "jaminan_10": "elit",
       "pity": 10000,
       "pemain": [
@@ -100,31 +100,6 @@
           "age": 42,
           "nat": "Portugal",
           "statistik": { "kecepatan": 95, "tembakan": 120, "umpan": 80, "dribel": 90, "bertahan": 55, "fisik": 110 }
-        }
-      ]
-    },
-    {
-      "id": "event-free-koin-maintenance",
-      "nama": "FREE KOIN KHUSUS SETELAH MAINTENANCE",
-      "info": "Nukarin uang menjadi koin, setiap 10 uang jadi 100 koin!",
-      "mata_uang": "uang",
-      "harga1": 10,
-      "harga10": 100,
-      "warna": "#00FF88",
-      "mulai": "2026-12-30 21:26",
-      "selesai": "2026-12-30 21:35",
-      "peluang": { "bagus": 60, "langka": 25, "elit": 10, "legenda": 5 },
-      "peluang_unggulan": 100,
-      "jaminan_10": "elit",
-      "pity": 10,
-      "pemain": [
-        {
-          "name": "100 Koin",
-          "pos": "FW",
-          "ovr": 85,
-          "age": 18,
-          "nat": "Koin",
-          "statistik": { "kecepatan": 100, "tembakan": 100, "umpan": 100, "dribel": 100, "bertahan": 100, "fisik": 100 }
         }
       ]
     }
