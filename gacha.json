@@ -64,7 +64,7 @@
       "mulai": "2026-12-31 03:00",
       "selesai": "2027-01-02 23:59",
       "peluang": { "bagus": 94.5, "langka": 3, "elit": 2, "legenda": 0.5 },
-      "peluang_unggulan": 0.5,
+      "peluang_unggulan": 0.1,
       "jaminan_10": "elit",
       "pity": 10000,
       "pemain": [
