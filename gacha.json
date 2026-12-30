@@ -14,7 +14,7 @@
       "selesai": "2027-01-01 12:00",
       "peluang": { "biasa": 45, "bagus": 30, "langka": 15, "elit": 10 },
       "peluang_unggulan": 10,
-      "jaminan_10": "langka",
+      "jaminan_10": "elit",
       "pity": 999,
       "pemain": [
         {
