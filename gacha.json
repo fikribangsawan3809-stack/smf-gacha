@@ -2,7 +2,7 @@
   "format": "SMF-GACHA",
   "zona": "Asia/Jakarta",
   "maintenance": {
-    "aktif": true,
+    "aktif": false,
     "pesan": "Dream Team sedang maintenance. Silakan main di Mode Karier (offline).",
     "selesai": ""
   },
