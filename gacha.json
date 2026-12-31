@@ -2,21 +2,9 @@
   "format": "SMF-GACHA",
   "zona": "Asia/Jakarta",
   "jenis_kartu": {
-    "showtime": {
-      "nama": "Show Time",
-      "warna": "#FF3D81",
-      "bonus": 0
-    },
-    "bigtime": {
-      "nama": "Big Time",
-      "warna": "#FF7A1A",
-      "bonus": 0
-    },
-    "epic": {
-      "nama": "Epic",
-      "warna": "#18D6C8",
-      "bonus": 0
-    }
+    "showtime": { "nama": "Show Time", "warna": "#FF3D81", "bonus": 0 },
+    "bigtime": { "nama": "Big Time", "warna": "#FF7A1A", "bonus": 0 },
+    "epic": { "nama": "Epic", "warna": "#18D6C8", "bonus": 0 }
   },
   "banners": [
     {
@@ -25,13 +13,7 @@
       "mata_uang": "uang",
       "harga1": 1500,
       "harga10": 13500,
-      "peluang": {
-        "biasa": 76,
-        "bagus": 19,
-        "langka": 4.4,
-        "elit": 0.5,
-        "legenda": 0.1
-      }
+      "peluang": { "biasa": 76, "bagus": 19, "langka": 4.4, "elit": 0.5, "legenda": 0.1 }
     },
     {
       "id": "koin",
@@ -39,12 +21,7 @@
       "mata_uang": "koin",
       "harga1": 100,
       "harga10": 900,
-      "peluang": {
-        "bagus": 60,
-        "langka": 31,
-        "elit": 7.5,
-        "legenda": 1.5
-      },
+      "peluang": { "bagus": 60, "langka": 31, "elit": 7.5, "legenda": 1.5 },
       "jaminan_10": "elit",
       "pity": 40
     },
@@ -58,12 +35,7 @@
       "warna": "#6CB4EE",
       "mulai": "2026-12-31 06:00",
       "selesai": "2027-01-05 09:00",
-      "peluang": {
-        "bagus": 55,
-        "langka": 33,
-        "elit": 10,
-        "legenda": 2
-      },
+      "peluang": { "bagus": 55, "langka": 33, "elit": 10, "legenda": 2 },
       "peluang_unggulan": 2,
       "jaminan_10": "elit",
       "pity": 50,
@@ -77,14 +49,7 @@
           "jenis": "epic",
           "kelangkaan": "legenda",
           "batas": 1,
-          "statistik": {
-            "kecepatan": 92,
-            "tembakan": 97,
-            "umpan": 96,
-            "dribel": 99,
-            "bertahan": 55,
-            "fisik": 90
-          }
+          "statistik": { "kecepatan": 92, "tembakan": 97, "umpan": 96, "dribel": 99, "bertahan": 55, "fisik": 90 }
         }
       ]
     },
@@ -98,12 +63,7 @@
       "warna": "#FFD700",
       "mulai": "2027-01-01 00:00",
       "selesai": "2027-01-01 12:00",
-      "peluang": {
-        "biasa": 45,
-        "bagus": 30,
-        "langka": 15,
-        "elit": 10
-      },
+      "peluang": { "biasa": 45, "bagus": 30, "langka": 15, "elit": 10 },
       "peluang_unggulan": 10,
       "jaminan_10": "elit",
       "pity": 999,
@@ -116,14 +76,7 @@
           "nat": "Brazil",
           "jenis": "showtime",
           "kelangkaan": "elit",
-          "statistik": {
-            "kecepatan": 96,
-            "tembakan": 82,
-            "umpan": 80,
-            "dribel": 90,
-            "bertahan": 35,
-            "fisik": 68
-          }
+          "statistik": { "kecepatan": 96, "tembakan": 82, "umpan": 80, "dribel": 90, "bertahan": 35, "fisik": 68 }
         },
         {
           "name": "Kevin De Bruyne",
@@ -133,14 +86,7 @@
           "nat": "Belgia",
           "jenis": "showtime",
           "kelangkaan": "elit",
-          "statistik": {
-            "kecepatan": 72,
-            "tembakan": 88,
-            "umpan": 95,
-            "dribel": 87,
-            "bertahan": 65,
-            "fisik": 78
-          }
+          "statistik": { "kecepatan": 72, "tembakan": 88, "umpan": 95, "dribel": 87, "bertahan": 65, "fisik": 78 }
         }
       ]
     },
@@ -154,12 +100,7 @@
       "warna": "#FF7A1A",
       "mulai": "2026-12-31 08:08",
       "selesai": "2027-01-07 09:00",
-      "peluang": {
-        "bagus": 47,
-        "langka": 35,
-        "elit": 12,
-        "legenda": 6
-      },
+      "peluang": { "bagus": 47, "langka": 35, "elit": 12, "legenda": 6 },
       "peluang_unggulan": 2,
       "jaminan_10": "elit",
       "pity": 500,
@@ -173,18 +114,8 @@
           "jenis": "bigtime",
           "kelangkaan": "legenda",
           "batas": 1,
-          "statistik": {
-            "kecepatan": 100,
-            "tembakan": 110,
-            "umpan": 88,
-            "dribel": 100,
-            "bertahan": 45,
-            "fisik": 85
-          },
-          "skill": [
-            "pengganti_super",
-            "penentu_menit_akhir"
-          ]
+          "statistik": { "kecepatan": 100, "tembakan": 110, "umpan": 88, "dribel": 100, "bertahan": 45, "fisik": 85 },
+          "skill": ["pengganti_super"]
         },
         {
           "name": "Lamine Yamal",
@@ -195,18 +126,8 @@
           "jenis": "bigtime",
           "kelangkaan": "legenda",
           "batas": 1,
-          "statistik": {
-            "kecepatan": 98,
-            "tembakan": 92,
-            "umpan": 99,
-            "dribel": 102,
-            "bertahan": 38,
-            "fisik": 72
-          },
-          "skill": [
-            "umpan_kritis",
-            "lengkung_kilat"
-          ]
+          "statistik": { "kecepatan": 98, "tembakan": 92, "umpan": 99, "dribel": 102, "bertahan": 38, "fisik": 72 },
+          "skill": ["umpan_kritis", "lengkung_kilat"]
         },
         {
           "name": "Pau Cubarsi",
@@ -217,18 +138,8 @@
           "jenis": "bigtime",
           "kelangkaan": "legenda",
           "batas": 1,
-          "statistik": {
-            "kecepatan": 84,
-            "tembakan": 55,
-            "umpan": 90,
-            "dribel": 78,
-            "bertahan": 105,
-            "fisik": 98
-          },
-          "skill": [
-            "tembok_baja",
-            "pengawalan_dewa"
-          ]
+          "statistik": { "kecepatan": 84, "tembakan": 55, "umpan": 90, "dribel": 78, "bertahan": 105, "fisik": 98 },
+          "skill": ["tembok_baja", "pengawalan_dewa"]
         }
       ]
     }
