@@ -2,15 +2,15 @@
   "format": "SMF-GACHA",
   "zona": "Asia/Jakarta",
   "maintenance": {
-    "aktif": false,
+    "aktif": true,
     "pesan": "Dream Team sedang maintenance. Silakan main di Mode Karier (offline).",
     "selesai": ""
   },
   "update": {
-    "versi_terbaru": "6.7",
-    "versi_minimal": "6.7",
+    "versi_terbaru": "6.9",
+    "versi_minimal": "6.9",
     "link": "",
-    "catatan": ""
+    "catatan": "update woy"
   },
   "jenis_kartu": {
     "showtime": { "nama": "Show Time", "warna": "#FF3D81", "bonus": 0 },
