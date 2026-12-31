@@ -168,7 +168,7 @@
       "harga10": 6000,
       "warna": "#FF7A1A",
       "mulai": "2026-12-31 12:00",
-      "selesai": "2026-12-01 00:00",
+      "selesai": "2026-01-01 00:00",
       "peluang": { "bagus": 60, "langka": 30, "elit": 10 },
       "peluang_unggulan": 5,
       "jaminan_10": "elit",
