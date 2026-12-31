@@ -2,14 +2,14 @@
   "format": "SMF-GACHA",
   "zona": "Asia/Jakarta",
   "maintenance": {
-    "aktif": false,
+    "aktif": true,
     "pesan": "Dream Team sedang maintenance. Silakan main di Mode Karier (offline).",
     "selesai": ""
   },
   "update": {
-    "versi_terbaru": "6.9",
-    "versi_minimal": "6.9",
-    "link": "",
+    "versi_terbaru": "7.0",
+    "versi_minimal": "7.0",
+    "link":"https://rapzdeveloper.itch.io/super-manager-fo",
     "catatan": "update woy"
   },
   "jenis_kartu": {
