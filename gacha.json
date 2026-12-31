@@ -115,7 +115,9 @@
           "kelangkaan": "legenda",
           "batas": 1,
           "statistik": { "kecepatan": 100, "tembakan": 110, "umpan": 88, "dribel": 100, "bertahan": 45, "fisik": 85 },
-          "skill": ["pengganti_super"]
+          "skill": [
+            { "tipe": "pengganti_super", "nama": "Pengganti Super" }
+          ]
         },
         {
           "name": "Lamine Yamal",
@@ -127,7 +129,10 @@
           "kelangkaan": "legenda",
           "batas": 1,
           "statistik": { "kecepatan": 98, "tembakan": 92, "umpan": 99, "dribel": 102, "bertahan": 38, "fisik": 72 },
-          "skill": ["umpan_kritis", "lengkung_kilat"]
+          "skill": [
+            { "tipe": "umpan_maut", "nama": "Umpan Kritis" },
+            { "tipe": "lengkung_kilat", "nama": "Tembakan Lengkung Kilat" }
+          ]
         },
         {
           "name": "Pau Cubarsi",
@@ -139,7 +144,10 @@
           "kelangkaan": "legenda",
           "batas": 1,
           "statistik": { "kecepatan": 84, "tembakan": 55, "umpan": 90, "dribel": 78, "bertahan": 105, "fisik": 98 },
-          "skill": ["tembok_baja", "pengawalan_dewa"]
+          "skill": [
+            { "tipe": "tembok_baja", "nama": "Tembok Baja" },
+            { "tipe": "raja_udara", "nama": "Pengawalan Dewa" }
+          ]
         }
       ]
     }
