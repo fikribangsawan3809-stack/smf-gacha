@@ -187,6 +187,39 @@
           "skill": ["penjinak_penalti"]
         }
       ]
+    },
+    {
+      "id": "event-hazard-bigtime-2010",
+      "nama": "Hazard Big Time 2010",
+      "info": "Kartu edisi terbatas, cuma selama event!",
+      "mata_uang": "koin",
+      "harga1": 1000,
+      "harga10": 8000,
+      "warna": "#FF7A1A",
+      "mulai": "2027-01-01 07:03",
+      "selesai": "2027-01-02 12:00",
+      "peluang": { "bagus": 60, "langka": 30, "elit": 10, "legenda": 0 },
+      "peluang_unggulan": 2,
+      "jaminan_10": "elit",
+      "pity": 0,
+      "pemain": [
+        {
+          "name": "Eden Hazard",
+          "pos": "FW",
+          "ovr": 98,
+          "age": 19,
+          "nat": "Belgia",
+          "jenis": "bigtime",
+          "kelangkaan": "legenda",
+          "gaya": "Pemburu Celah",
+          "statistik": { "kecepatan": 108, "tembakan": 107, "umpan": 102, "dribel": 120, "bertahan": 45, "fisik": 97 },
+          "skill": [
+            { "tipe": "zig_zag_dribble", "level": 3 },
+            { "tipe": "tak_terbendung", "level": 3 },
+            { "tipe": "lari_kilat", "level": 1 }
+          ]
+        }
+      ]
     }
   ]
 }
