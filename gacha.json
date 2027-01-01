@@ -38,76 +38,6 @@
       "pity": 40
     },
     {
-      "id": "event-messi-2027",
-      "nama": "Spesial Messi",
-      "info": "Kartu edisi terbatas, cuma selama event!",
-      "mata_uang": "koin",
-      "harga1": 150,
-      "harga10": 1350,
-      "warna": "#6CB4EE",
-      "mulai": "2026-12-31 00:00",
-      "selesai": "2027-01-07 23:59",
-      "peluang": { "bagus": 55, "langka": 33, "elit": 10, "legenda": 2 },
-      "peluang_unggulan": 2,
-      "jaminan_10": "elit",
-      "pity": 50,
-      "pemain": [
-        {
-          "name": "Lionel Messi",
-          "pos": "FW",
-          "ovr": 95,
-          "age": 29,
-          "nat": "Argentina",
-          "jenis": "bigtime",
-          "kelangkaan": "legenda",
-          "batas": 1,
-          "statistik": { "kecepatan": 92, "tembakan": 97, "umpan": 96, "dribel": 99, "bertahan": 55, "fisik": 90 },
-          "skill": [
-            { "tipe": "lengkung_kilat", "nama": "Tendangan Pisang", "level": 3 },
-            "dribel_sulap",
-            { "tipe": "pengganti_super", "level": 2 }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "event-hny-2027-v3",
-      "nama": "HAPPY NEW YEAR",
-      "info": "Kartu edisi terbatas, cuma selama event!",
-      "mata_uang": "koin",
-      "harga1": 50,
-      "harga10": 500,
-      "warna": "#FFD700",
-      "mulai": "2027-01-01 00:00",
-      "selesai": "2027-01-01 12:00",
-      "peluang": { "biasa": 45, "bagus": 30, "langka": 15, "elit": 10 },
-      "peluang_unggulan": 10,
-      "jaminan_10": "elit",
-      "pity": 999,
-      "pemain": [
-        {
-          "name": "Vinicius Junior",
-          "pos": "FW",
-          "ovr": 85,
-          "age": 26,
-          "nat": "Brazil",
-          "jenis": "showtime",
-          "kelangkaan": "elit",
-          "statistik": { "kecepatan": 96, "tembakan": 82, "umpan": 80, "dribel": 90, "bertahan": 35, "fisik": 68 }
-        },
-        {
-          "name": "Kevin De Bruyne",
-          "pos": "MF",
-          "ovr": 85,
-          "age": 35,
-          "nat": "Belgia",
-          "jenis": "showtime",
-          "kelangkaan": "elit",
-          "statistik": { "kecepatan": 72, "tembakan": 88, "umpan": 95, "dribel": 87, "bertahan": 65, "fisik": 78 }
-        }
-      ]
-    },
-    {
       "id": "event-pildun-2026-champions",
       "nama": "Special Pildun 2026 Champions",
       "info": "Kartu edisi terbatas, cuma selama event!",
@@ -217,6 +147,54 @@
             { "tipe": "zig_zag_dribble", "level": 3 },
             { "tipe": "tak_terbendung", "level": 3 },
             { "tipe": "lari_kilat", "level": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "event-gelandang-ultimate",
+      "nama": "Gelandang Ultimate",
+      "info": "Kartu edisi terbatas, cuma selama event!",
+      "mata_uang": "koin",
+      "harga1": 1000,
+      "harga10": 9500,
+      "warna": "#FF7A1A",
+      "mulai": "2027-01-01 17:03",
+      "selesai": "2027-01-04 07:00",
+      "peluang": { "bagus": 60, "langka": 30, "elit": 10, "legenda": 0 },
+      "peluang_unggulan": 5,
+      "jaminan_10": "elit",
+      "pity": 0,
+      "pemain": [
+        {
+          "name": "Andres Iniesta",
+          "pos": "MF",
+          "ovr": 95,
+          "age": 28,
+          "nat": "Spanyol",
+          "jenis": "bigtime",
+          "kelangkaan": "legenda",
+          "batas": 1,
+          "statistik": { "kecepatan": 102, "tembakan": 101, "umpan": 115, "dribel": 112, "bertahan": 78, "fisik": 85 },
+          "skill": [
+            { "tipe": "umpan_maut", "level": 3 },
+            { "tipe": "dribel_sulap", "level": 3 }
+          ]
+        },
+        {
+          "name": "Zinedine Zidane",
+          "pos": "MF",
+          "ovr": 97,
+          "age": 29,
+          "nat": "Prancis",
+          "jenis": "bigtime",
+          "kelangkaan": "legenda",
+          "batas": 1,
+          "statistik": { "kecepatan": 106, "tembakan": 108, "umpan": 112, "dribel": 110, "bertahan": 85, "fisik": 107 },
+          "skill": [
+            { "tipe": "akrobat", "level": 3 },
+            { "tipe": "visi_elang", "level": 3 },
+            { "tipe": "eksekutor", "level": 3 }
           ]
         }
       ]
